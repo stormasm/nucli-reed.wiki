@@ -9,5 +9,5 @@ This brings buffer.rs into the mix which is a replacement for script.rs with the
 
 ### nu_completion
 
-This brings the nu-completer crate into the repository so local changes can be made to this crate outside of the release.
+This brings the nu-completer crate into the repository so local changes can be made to this crate outside of the release.  This branch will track main and be a few commits ahead of main with the additional functionality of the nu-completer crate broken out into this branch.
 
